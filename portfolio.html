@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bhagavatula N V Sai Sri Datta, developer portfolio</title>
+<meta name="claude:search" content="A one-page developer portfolio with featured projects, an internship, a hackathons dropdown, skills, education and contact links. Blue editorial layout with light and dark themes.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5fa;--card:#fff;--ink:#111a33;--soft:#505c7a;--line:#d3d9e8;--hi:#2a45d1;--on:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1326;--card:#161f39;--ink:#eaeefb;--soft:#a7b1ce;--line:#2b375a;--hi:#9aabff;--on:#0d1326;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1326;--card:#161f39;--ink:#eaeefb;--soft:#a7b1ce;--line:#2b375a;--hi:#9aabff;--on:#0d1326;color-scheme:dark}
+*{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(4rem + env(safe-area-inset-top,0px))}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 "Instrument Sans",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.w{max-width:60rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3,summary{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15}
+a{color:var(--hi);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .w{display:flex;gap:1.25rem;overflow-x:auto;padding-block:.8rem;white-space:nowrap}
+nav a{text-decoration:none;color:var(--ink);font-weight:600}
+header{padding:4.5rem 0 3rem}
+h1{font-size:clamp(2.4rem,8vw,4.8rem);font-weight:800;letter-spacing:-.025em;margin:0 0 1.25rem}
+h1 span{display:block;color:var(--hi)}
+header p{max-width:36rem;font-size:1.2rem;color:var(--soft)}
+.btns{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.75rem}
+.btns a{border:1.5px solid var(--hi);border-radius:.4rem;padding:.55rem 1.1rem;text-decoration:none;font-weight:600}
+.btns a:first-child{background:var(--hi);color:var(--on)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));border-block:1px solid var(--line);margin:0;padding:1.25rem 0;gap:1rem}
+.facts b{display:block;font:800 1.9rem "Bricolage Grotesque",sans-serif}
+.facts div{color:var(--soft)}.facts b{color:var(--ink)}
+section{padding-top:3.5rem}
+h2{font-size:2rem;margin:0 0 1.25rem}
+h3{font-size:1.3rem;margin:0 0 .5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,25rem),1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:.7rem;padding:1.4rem;display:flex;flex-direction:column}
+.card p{margin:0 0 1rem;color:var(--soft)}
+.card small{margin-top:auto;font-size:.88rem}
+.card a{margin-top:.5rem;font-weight:600}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;font-size:.8rem;margin-bottom:1rem}
+.flow i{font-style:normal;border:1px solid var(--hi);border-radius:.3rem;padding:.1rem .45rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:.7rem}
+summary{cursor:pointer;padding:1.25rem 1.4rem;font-size:1.3rem;font-weight:800;display:flex;justify-content:space-between;gap:1rem;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"Show +";font-size:1rem;color:var(--hi);white-space:nowrap}
+details[open] summary::after{content:"Hide –"}
+.hack{padding:1.1rem 1.4rem;border-top:1px solid var(--line)}
+.hack p{margin:0;color:var(--soft)}
+dl{display:grid;grid-template-columns:11rem 1fr;gap:.8rem 1.5rem;margin:0}
+dt{font-weight:600}dd{margin:0;color:var(--soft)}
+footer{margin-top:4rem;border-top:1px solid var(--line);padding:2.5rem 0 3rem}
+@media(max-width:34rem){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:1rem}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="w"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#hackathons">Hackathons</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+<main class="w">
+<header>
+<h1>Bhagavatula N V <span>Sai Sri Datta</span></h1>
+<p>Final-year Computer Science student in Hyderabad. I build web apps with machine learning and LLM features, and automations that replace manual work.</p>
+<div class="btns"><a href="mailto:bnvsaisridatta@gmail.com">Email me</a><a href="https://github.com/bnvsaisridatta">GitHub</a><a href="https://www.linkedin.com/in/bnvsaisridatta/">LinkedIn</a><a href="https://leetcode.com/Sai_Sri_Datta/">LeetCode</a></div>
+</header>
+<div class="facts">
+<div><b>8.53</b>CGPA out of 10</div>
+<div><b>200+</b>LeetCode problems</div>
+<div><b>2027</b>B.Tech graduation</div>
+</div>
+
+<section id="projects"><h2>Projects</h2>
+<div class="grid">
+<article class="card"><h3>GameAddicted</h3>
+<div class="flow" aria-label="Random Forest, Gradient Boosting and SVM feed Logistic Regression"><i>Random Forest</i><i>Gradient Boosting</i><i>SVM</i>→<i>Logistic Regression</i></div>
+<p>A Django app that classifies game addiction risk from a questionnaire using a stacking ensemble. I led a team of three from requirements to integration.</p>
+<small>Python, Django, scikit-learn</small><a href="https://github.com/bnvsaisridatta/gameaddicted-detection">View the code</a></article>
+<article class="card"><h3>InternShield</h3>
+<p>Screens internship offers for common fraud patterns and explains in plain language why an offer looks risky.</p>
+<small>JavaScript, HTML, CSS</small><a href="https://bnvsaisridatta.github.io/InternShield/">Try it</a></article>
+<article class="card"><h3>VitalStats</h3>
+<p>A global health dashboard with counters, year filters and comparison charts built on public data.</p>
+<small>JavaScript, Chart.js, WHO and World Bank APIs</small><a href="https://bnvsaisridatta.github.io/global-life-death-observatory/">Open the dashboard</a></article>
+<article class="card"><h3>MCQ generator</h3>
+<p>My final-year major project, in progress: a pipeline that creates multiple-choice questions from source material.</p>
+<small>LangChain, Gemini</small></article>
+</div></section>
+
+<section id="experience"><h2>Experience</h2>
+<div class="card"><h3>Python and Automation Intern</h3>
+<p>Jarurat Care Foundation, Hyderabad. September 2026 to January 2027.</p>
+<ul><li>Built a leave automation system with Google Forms, Sheets and Apps Script for an intern database and absentee dashboard.</li>
+<li>Wrote logic that merges three data sources, removes duplicates across 500+ responses and recalculates internship end dates.</li>
+<li>Developed Python scrapers that collect organisation and blood bank details into Google Sheets.</li></ul></div></section>
+
+<section id="hackathons">
+<details><summary>Hackathons</summary>
+<div class="hack"><h3>Bharatiya Antariksh Hackathon 2026</h3><p>Project: CNN-LSTM model for air quality (AQI) and formaldehyde hotspots.</p></div>
+<div class="hack"><h3>ABB Accelerator 2026</h3><p>Project: OperatorAI, a smart control-room interface (team). <a href="https://bnvsaisridatta.github.io/Operator-AI-smart-HMI/">Demo</a></p></div>
+<div class="hack"><h3>Gen AI APAC</h3><p>Project: CivIQ, a decision dashboard for smarter communities. <a href="https://github.com/bnvsaisridatta/CivIQ">Code</a></p></div>
+<div class="hack"><h3>Reddit Games with a Hook</h3><p>Project: Cartograph, a game prototype built with Phaser 3.</p></div>
+<div class="hack"><h3>GDG Solution Challenge 2025</h3><p>Project: E-Voting, a demo electronic voting system. <a href="https://github.com/bnvsaisridatta/E-Voting">Code</a></p></div>
+</details></section>
+
+<section id="skills"><h2>Skills</h2>
+<dl><dt>Languages</dt><dd>Python, Java, JavaScript, SQL, C, HTML/CSS</dd>
+<dt>AI and ML</dt><dd>scikit-learn, LangChain, Gemini API, Claude API, Ollama</dd>
+<dt>Web</dt><dd>Django, React, Next.js, Node.js, REST APIs</dd>
+<dt>Tools and cloud</dt><dd>Git, GitHub, Google Cloud, Apps Script, Power BI</dd></dl></section>
+
+<section id="education"><h2>Education</h2>
+<dl><dt>2023 – 2027</dt><dd>B.Tech in Computer Science and Engineering, CMR Engineering College. CGPA 8.53/10.</dd>
+<dt>2021 – 2023</dt><dd>Intermediate (MPC), SR Junior College. 94.5%.</dd>
+<dt>Certifications</dt><dd>Google Cloud Gen AI Leader, Google ML Crash Course, IBM Cybersecurity Fundamentals, Anthropic Claude API, Elements of AI. <a href="https://www.credly.com/users/bhagavatula-n-v-sai-sri-datta">All credentials</a></dd></dl></section>
+</main>
+<footer id="contact"><div class="w"><h2>Let’s talk</h2>
+<p>I’m looking for AI/ML, full-stack and cybersecurity roles.</p>
+<a href="mailto:bnvsaisridatta@gmail.com">bnvsaisridatta@gmail.com</a></div></footer>
+<script>
+// Open the hackathon dropdown when its nav link is used.
+document.querySelector('a[href="#hackathons"]').addEventListener("click",()=>document.querySelector("details").open=true);
+</script>
+</body>
+</html>
